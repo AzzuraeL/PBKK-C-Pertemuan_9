@@ -1,0 +1,121 @@
+:root {
+    --ink: #1e1b4b;
+    --muted: #475569;
+    --paper: #f8fafc;
+    --line: #e2e8f0;
+    --accent: #b45309;
+    --indigo: #312e81;
+    --deep-indigo: #1e1b4b;
+    --bs-body-color: var(--ink);
+    --bs-body-font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    --bs-link-color: var(--indigo);
+    --bs-link-hover-color: var(--deep-indigo);
+}
+
+body { background: var(--paper); }
+a { text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid #d97706; outline-offset: 3px; }
+.skip-link { position: fixed; z-index: 1100; top: 8px; left: 8px; padding: .55rem 1rem; background: white; }
+.text-muted { color: var(--muted) !important; }
+.card { --bs-card-border-color: var(--line); --bs-card-border-radius: .8rem; }
+.btn-primary { --bs-btn-bg: #312e81; --bs-btn-border-color: #312e81; --bs-btn-hover-bg: #1e1b4b; --bs-btn-hover-border-color: #1e1b4b; --bs-btn-active-bg: #1e1b4b; --bs-btn-active-border-color: #1e1b4b; --bs-btn-focus-shadow-rgb: 49, 46, 129; }
+.btn-outline-primary { --bs-btn-color: #312e81; --bs-btn-border-color: #94a3b8; --bs-btn-hover-bg: #312e81; --bs-btn-hover-border-color: #312e81; --bs-btn-active-bg: #1e1b4b; --bs-btn-active-border-color: #1e1b4b; --bs-btn-focus-shadow-rgb: 49, 46, 129; }
+.pagination { --bs-pagination-active-bg: #312e81; --bs-pagination-active-border-color: #312e81; }
+.form-control:focus, .form-select:focus { border-color: #6366f1; box-shadow: 0 0 0 .2rem #312e8126; }
+.form-label { font-weight: 600; }
+
+.cinelog-brand { font-weight: 800; letter-spacing: -.045em; font-size: 1.4rem; text-decoration: none; }
+.public-header { background: white; border-bottom: 1px solid var(--line); }
+.public-nav { display: flex; min-height: 68px; align-items: center; justify-content: space-between; gap: .75rem; }
+.public-nav .cinelog-brand { color: var(--ink); }
+.public-nav .cinelog-brand span { color: var(--accent); }
+.public-links { display: flex; align-items: center; gap: clamp(.55rem, 2.5vw, 1.6rem); }
+.public-links > a:not(.btn) { color: var(--muted); text-decoration: none; font-weight: 600; }
+.public-links > a:hover, .public-links > a[aria-current] { color: var(--indigo); text-decoration: underline; }
+.cinelog-public { min-height: 100vh; display: flex; flex-direction: column; }
+.public-main { flex: 1; padding-top: clamp(1.65rem, 4vw, 3rem); padding-bottom: 3.5rem; }
+.public-footer, .admin-footer { border-top: 1px solid var(--line); padding: 1.1rem 0; color: var(--muted); font-size: .875rem; }
+.public-footer span, .admin-footer span { margin-inline: .3rem; }
+
+.welcome { display: flex; align-items: center; justify-content: space-between; gap: 2rem; background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%); color: white; border-radius: 1rem; padding: clamp(1.75rem, 5vw, 3.3rem); }
+.welcome h1 { font-family: Georgia, serif; font-size: clamp(2.35rem, 5vw, 4rem); letter-spacing: -.045em; line-height: 1.04; margin-bottom: 1rem; }
+.welcome p { max-width: 35rem; color: #e0e7ff; font-size: 1.05rem; margin-bottom: 1.35rem; }
+.welcome img { width: min(14vw, 150px); height: auto; margin-inline: min(5vw, 60px); border-radius: .65rem; }
+.welcome .btn { --bs-btn-color: #1e1b4b; --bs-btn-bg: #fef3c7; --bs-btn-border-color: #fef3c7; --bs-btn-hover-color: #1e1b4b; --bs-btn-hover-bg: #fde68a; --bs-btn-hover-border-color: #fde68a; --bs-btn-active-color: #1e1b4b; --bs-btn-active-bg: #fde68a; }
+.home-collection { margin-top: 2.4rem; }
+.section-heading, .catalog-heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.home-collection .section-heading { margin-bottom: 1rem; }
+.section-heading > a { flex: none; }
+.page-heading { margin-bottom: 1.6rem; }
+.page-heading h1 { margin-bottom: .35rem; font-size: clamp(1.85rem, 4.5vw, 2.65rem); font-weight: 730; letter-spacing: -.045em; }
+.page-heading p { margin-bottom: 0; color: var(--muted); }
+.catalog-search { width: min(100%, 460px); }
+.search-results { color: var(--muted); }
+
+.collection-card { overflow: hidden; }
+.collection-card:hover { border-color: #a5b4fc; }
+.collection-card .card-body { padding: 1rem 1.2rem 1.15rem; }
+.collection-card .card-title { letter-spacing: -.015em; }
+.collection-card .card-title a { color: var(--ink); text-decoration: none; }
+.collection-card .card-title a:focus-visible { outline: 0; }
+.collection-card:focus-within { outline: 3px solid #d97706; outline-offset: 3px; }
+.poster-art { display: grid; place-items: center; min-height: 152px; background: var(--cover-color, #312e81); }
+.poster-art img { display: block; max-width: 100%; object-fit: contain; }
+.poster-art-uploaded img { width: 100%; height: 152px; object-fit: cover; }
+.tone-0 { --cover-color: #312e81; }
+.tone-1 { --cover-color: #7c2d12; }
+.tone-2 { --cover-color: #0f766e; }
+.tone-3 { --cover-color: #4c1d95; }
+.film-genre { color: var(--accent); font-size: .78rem; text-transform: uppercase; font-weight: 750; letter-spacing: .08em; }
+.film-meta { color: var(--muted); font-size: .9rem; }
+.film-meta span { margin-inline: .22rem; }
+.back-link { display: inline-block; margin-bottom: 1.2rem; }
+.book-detail { display: grid; grid-template-columns: minmax(240px, 34%) 1fr; overflow: hidden; }
+.book-detail .poster-art { min-height: 320px; }
+.book-detail .poster-art:not(.poster-art-uploaded) img { width: 145px; height: auto; }
+.book-detail .poster-art-uploaded img { height: 320px; }
+.book-detail-body { padding: clamp(1.4rem, 5vw, 3rem); }
+.book-detail h1 { font-family: Georgia, serif; font-size: clamp(1.8rem, 4.5vw, 3rem); }
+.book-facts { display: flex; flex-wrap: wrap; gap: 2rem; margin: 1.4rem 0 1.7rem; border-bottom: 1px solid var(--line); }
+.book-facts dt { color: var(--muted); font-size: .85rem; }
+.description { max-width: 60ch; white-space: pre-wrap; }
+.account-panel { max-width: 470px; margin-top: clamp(.5rem, 4vw, 3rem); }
+.account-panel .card-body { padding: clamp(1.3rem, 5vw, 2.25rem); }
+
+.cinelog-admin .sb-topnav { background: var(--deep-indigo); gap: .75rem; }
+.cinelog-admin .navbar-brand span { color: #fbbf24; }
+.cinelog-admin .sb-sidenav-light { background: white; border-right: 1px solid var(--line); }
+.cinelog-admin .sb-sidenav-menu-heading { color: var(--muted); letter-spacing: .07em; }
+.cinelog-admin .sb-sidenav-menu .nav-link { color: var(--ink); margin: .15rem .65rem; border-radius: .5rem; padding: .65rem .85rem; }
+.cinelog-admin .sb-sidenav-menu .nav-link:hover, .cinelog-admin .sb-sidenav-menu .nav-link.active { background: #e0e7ff; color: #1e1b4b; }
+.cinelog-admin .sb-sidenav-light .sb-sidenav-footer { background: #eef2ff; }
+.cinelog-admin .catalog-shortcut { color: #e0e7ff; font-size: .875rem; }
+.admin-main, .admin-footer { padding-inline: clamp(1rem, 3vw, 2.75rem); }
+.admin-main { padding-top: clamp(1.4rem, 4vw, 2.65rem); padding-bottom: 2rem; }
+.admin-footer { margin-top: auto; }
+.stat-card .card-body, .recent-card .card-body, .admin-form .card-body { padding: clamp(1rem, 2vw, 1.45rem); }
+.stat-card { background: #eef2ff; }
+.stat-number { font-size: 3rem; line-height: 1.15; font-weight: 750; color: var(--deep-indigo); }
+.admin-table { min-width: 640px; }
+.admin-table thead th { background: #eef2ff; color: var(--muted); font-size: .82rem; }
+.admin-table td, .admin-table th { padding: .78rem 1rem; }
+.admin-table tbody tr:last-child td { border-bottom-width: 0; }
+.admin-table tbody td:last-child { width: 190px; }
+.admin-form { max-width: 1120px; }
+.admin-form .poster-art { border-radius: .45rem; overflow: hidden; }
+.admin-form .poster-art-uploaded img { height: 220px; }
+
+@media (max-width: 767.98px) {
+    .catalog-heading { align-items: stretch; flex-direction: column; }
+    .book-detail { grid-template-columns: 1fr; }
+    .book-detail .poster-art { min-height: 200px; }
+}
+
+@media (max-width: 575.98px) {
+    .welcome img { display: none; }
+    .public-nav { min-height: 60px; }
+    .cinelog-admin .sb-topnav { gap: .5rem; }
+    .cinelog-admin .sb-topnav .navbar-brand { width: auto; margin-right: 0; font-size: 1.22rem; }
+    .cinelog-admin .catalog-shortcut { font-size: .72rem; }
+    .admin-main .section-heading { align-items: flex-start; flex-direction: column; }
+}
